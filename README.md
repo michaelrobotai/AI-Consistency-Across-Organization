@@ -1,8 +1,6 @@
 # Consistent AI Output Across Models, Versions, and People: A Playbook
 
-Michael · December 8, 2026
-
-*Companion code: [battlecard-kit on GitHub](https://github.com/YOUR-USERNAME/battlecard-kit)*
+Michael · December 9, 2026
 
 To get consistent AI output across models, model versions, and colleagues, stop sharing prompts and start sharing a framework kit: one versioned package of instructions, templates, rubrics, examples, and tests that any person can load into any LLM, and that one owner improves on behalf of everyone.
 
